@@ -1293,5 +1293,12 @@
     "hour": 15,
     "flag": "coffee",
     "recordedAt": "2026-11-06T22:00:38.000Z"
+  },
+  {
+    "id": "KQ7vk1MOXSyu",
+    "date": "2026-11-26",
+    "hour": 9,
+    "energy": "avg",
+    "recordedAt": "2026-11-26T15:15:57.000Z"
   }
 ]
