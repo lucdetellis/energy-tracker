@@ -1300,5 +1300,12 @@
     "hour": 9,
     "energy": "avg",
     "recordedAt": "2026-11-26T15:15:57.000Z"
+  },
+  {
+    "id": "wX8kDXvmi7oM",
+    "date": "2026-11-27",
+    "hour": 20,
+    "energy": "low",
+    "recordedAt": "2026-11-28T02:00:14.000Z"
   }
 ]
