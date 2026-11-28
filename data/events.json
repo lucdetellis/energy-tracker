@@ -1314,5 +1314,12 @@
     "hour": 21,
     "energy": "avg",
     "recordedAt": "2026-11-28T03:00:36.000Z"
+  },
+  {
+    "id": "JbpNPCF7zQZX",
+    "date": "2026-11-28",
+    "hour": 17,
+    "energy": "low",
+    "recordedAt": "2026-11-28T23:00:19.000Z"
   }
 ]
